@@ -44,4 +44,4 @@ No additional dependencies are required.
 
 This website was built from scratch without using
 an external website template. ChatGPT assisted with
-HTML, CSS and documentation.
+HTML, CSS and documentation
